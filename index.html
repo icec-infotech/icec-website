@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <meta name="description" content="ICEC 'Infotech', Etawah — Mobile-friendly pharmacy websites built to UPFSDA directions: Drug Licence, Registered Pharmacist, Shop Address & QR Code Driven Live Stock. Plus printing, CSC services, horoscopes, websites, videos & digital invitations." />
     <link rel="icon" href="data:," />
     <title>ICEC 'Infotech' — Pharmacy Website, UPFSDA के निर्देशों के अनुसार | Etawah</title>
@@ -30,27 +30,8 @@
         --shadow:0 18px 40px rgba(10,79,74,.14);
         --radius:18px;
       }
-      @media (prefers-color-scheme: dark){
-        :root{
-          --bg:#2b1a0e;
-          --bg-soft:#33200f;
-          --surface:#3a2513;
-          --surface-2:#472d18;
-          --ink:#e8f4f1;
-          --ink-soft:#bcd8d2;
-          --muted:#93b3ac;
-          --teal:#2bb3a3;
-          --teal-deep:#0d7a6f;
-          --teal-bright:#35c4b2;
-          --navy:#081c29;
-          --gold:#e0aa2e;
-          --gold-soft:#3a2f10;
-          --line:#5f3d1e;
-          --shadow:0 18px 40px rgba(0,0,0,.45);
-        }
-      }
       *{box-sizing:border-box}
-      html{scroll-behavior:smooth}
+      html{scroll-behavior:smooth;color-scheme:light}
       body{
         margin:0;
         font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -64,11 +45,11 @@
       a{color:var(--teal)}
       button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2rem}
       .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-      section{scroll-margin-top:255px}
+      section{scroll-margin-top:20px}
 
       /* ---------- Nav ---------- */
       header.nav{
-        position:sticky;top:0;z-index:50;
+        position:relative;
         background:linear-gradient(120deg,#0a4f4a 0%,#083f3a 45%,#0c2b3e 100%);
         border-bottom:1px solid rgba(255,255,255,.16);
         box-shadow:0 10px 30px rgba(8,40,38,.28);
@@ -84,7 +65,7 @@
       header.nav .nav-toggle{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
       header.nav .nav-toggle svg{stroke:#fff}
       .services-strip{
-        display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:nowrap;
+        display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;
         padding:9px 16px;background:rgba(0,0,0,.24);border-bottom:1px solid rgba(255,255,255,.16);
         color:#ffd968;font-weight:800;font-size:.95rem;letter-spacing:.04em;text-align:center;
       }
@@ -105,11 +86,11 @@
       .brand-name .icec{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(2.1rem,6vw,3.4rem);letter-spacing:.5px}
       .brand-name .infotech{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;color:var(--teal);font-size:clamp(2.1rem,6vw,3.4rem)}
       .brand-name small{display:block;font-size:1.1rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-deep);font-weight:800;margin-top:6px}
-      @media (prefers-color-scheme: dark){.brand-name small{color:var(--teal-bright)}}
       @media (max-width:560px){.brand-name small{font-size:.95rem}}
       .brand-contact{display:block;margin-top:5px;font-size:.84rem;line-height:1.5;color:var(--ink-soft);font-weight:600}
       .brand-contact .bc-line{display:block}
       .brand-contact svg{width:14px;height:14px;fill:var(--wa);vertical-align:-2px;margin-left:2px}
+      .brand-contact a{color:#fff;text-decoration:none}
       @media (max-width:560px){
         .brand-mark{width:56px;height:56px;flex-basis:56px}
         .brand-mark svg{width:34px;height:34px}
@@ -158,7 +139,6 @@
         padding:8px 16px;font-size:.88rem;font-weight:700;color:var(--teal-deep);
         white-space:nowrap;
       }
-      @media (prefers-color-scheme: dark){.header-tagline{color:var(--teal-bright)}}
       .header-tagline .dot{width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:var(--wa)}
       @media (max-width:560px){
         .header-tagline{font-size:.78rem;padding:6px 12px;white-space:normal;text-align:right}
@@ -183,7 +163,6 @@
       .btn-wa{background:var(--wa);color:#fff}
       .btn-wa:hover{filter:brightness(.93)}
       .btn-ghost{background:transparent;border-color:var(--teal);color:var(--teal-deep)}
-      @media (prefers-color-scheme: dark){.btn-ghost{color:var(--teal-bright)}}
       .trust-row{display:flex;flex-wrap:wrap;gap:10px}
       .trust-chip{
         background:var(--surface);border:1px solid var(--line);border-radius:12px;
@@ -225,7 +204,6 @@
         position:absolute;top:16px;right:18px;font-family:"Playfair Display",serif;font-style:italic;
         font-size:1.5rem;color:var(--gold-soft);font-weight:700;
       }
-      @media (prefers-color-scheme: dark){.point .num{color:#5a4a17}}
       .point .icon{
         width:52px;height:52px;border-radius:14px;background:var(--surface-2);
         display:grid;place-items:center;margin-bottom:14px;
@@ -323,17 +301,12 @@
       .svc .credit{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);text-align:center}
       .svc .credit .c1{font-size:.85rem;color:var(--muted);font-family:"Baloo 2",sans-serif}
       .svc .credit .c2{font-weight:800;font-size:1.08rem;color:var(--teal-deep)}
-      @media (prefers-color-scheme: dark){.svc .credit .c2{color:var(--teal-bright)}}
       .svc .credit .c3{font-size:.88rem;color:var(--gold);font-weight:700}
       .i-peach{background:#fdeeda}.i-peach svg{stroke:#b96a12}
       .i-sky{background:#e2f0fb}.i-sky svg{stroke:#2563a8}
       .i-gold{background:#faf0cd}.i-gold svg{stroke:#9a7408}
       .i-sage{background:#e4f2e2}.i-sage svg{stroke:#3d7a35}
       .i-rose{background:#fbe7ee}.i-rose svg{stroke:#b03060}
-      @media (prefers-color-scheme: dark){
-        .i-peach{background:#3d2c12}.i-sky{background:#16324a}.i-gold{background:#3a2f10}
-        .i-sage{background:#1d3319}.i-rose{background:#3d1c2a}
-      }
       .csc-band{
         margin-top:18px;background:var(--surface);border:2px solid var(--gold);border-radius:var(--radius);
         padding:22px;display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;
@@ -416,7 +389,7 @@
             <small>&amp; Common Service Centre</small>
             <span class="brand-contact">
               <span class="bc-line">46 Rajaganj, Etawah – 206001 (U.P.)</span>
-              <span class="bc-line">93191 47086<svg viewBox="0 0 24 24" aria-label="WhatsApp"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> • 95285 13220</span>
+              <span class="bc-line"><a href="tel:+919319147086">93191 47086</a><svg viewBox="0 0 24 24" aria-label="WhatsApp"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> • <a href="tel:+919528513220">95285 13220</a></span>
             </span>
           </span>
         </a>
